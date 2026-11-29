@@ -1,6 +1,6 @@
 # Учебные проекты
 
-Командные файлы Windows и проекты xStarter.
+Командные файлы Windows, проекты xStarter и программы на Pascal.
 
 ## Бакалавриат
 
@@ -29,3 +29,18 @@
 Для задания 1 нужны 7-Zip, PowerShell и права на запись в папку назначения, создание события и экспорт журнала приложений. Путь к 7-Zip и папки заданы в начале файла.
 
 В задаче 4 обе пары строк отчёта подписаны `C:`. При настройке проекта в xStarter сверьте вторую подпись с диском, указанным во втором действии получения сведений о диске.
+
+## Pascal
+
+Открывайте файлы `.pas` как отдельные программы. Для графического задания 8 нужен модуль `GraphABC` из PascalABC.NET.
+
+| Файл | Назначение |
+| --- | --- |
+| [`task-01-sum-values-below-three.pas`](pascal/task-01-sum-values-below-three.pas) | Заполняет матрицу случайными числами и суммирует элементы меньше трёх. |
+| [`task-02-count-digits.pas`](pascal/task-02-count-digits.pas) | Считает цифры целого числа. |
+| [`task-03-mask-odd-matrix-values.pas`](pascal/task-03-mask-odd-matrix-values.pas) | Показывает случайную матрицу с нечётными элементами, заменёнными нулями, и исходную матрицу. |
+| [`task-04-evaluate-trig-expression.pas`](pascal/task-04-evaluate-trig-expression.pas) | Вычисляет `sin(x) - 2·cos²(x)` для заданного `x` в радианах. |
+| [`task-05-count-nines.pas`](pascal/task-05-count-nines.pas) | Считает девятки в записи целого числа. |
+| [`task-06-select-neuron-functions.pas`](pascal/task-06-select-neuron-functions.pas) | Подбирает функции для трёх входных значений, чтобы приблизить сумму к заданному числу. |
+| [`task-07-trapezoid-integration.pas`](pascal/task-07-trapezoid-integration.pas) | Приближённо интегрирует `sin(x)` на отрезке от −2 до 2 методом трапеций. |
+| [`task-08-tv-static-animation.pas`](pascal/task-08-tv-static-animation.pas) | Рисует телевизор и анимирует помехи на экране. |
