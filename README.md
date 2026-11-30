@@ -74,3 +74,9 @@
 Учебный веб-справочник, созданный как курсовой проект по дисциплине «Разработка информационных ресурсов». В нём собраны материалы по истории робототехники, биографии учёных и изобретателей и обзоры платформ LEGO Mindstorms, Arduino, Fischertechnik, Xiaomi MiTu, ROBOTIS BIOLOID и VEX.
 
 Справочник написан на HTML и CSS. Для локального просмотра откройте [index.html](digital-guide/robotic-systems/index.html) в браузере из скачанного репозитория.
+
+## LEGO Mindstorms NXT и EV3
+
+В папке [nxt-ev3-robots](nxt-ev3-robots) восемь программ NXT (`.rbt`) и один проект EV3 (`.ev3`). Среди проектов NXT есть робот для сумо, лабиринт, роботизированная рука с вариантом для Bluetooth и управление освещением. Проект [Santa Rudolph](nxt-ev3-robots/santa-rudolph.ev3) управляет моторами и воспроизводит звук.
+
+Открывайте `.rbt` в LEGO Mindstorms NXT Software, а `.ev3` — в EV3 Lab.
