@@ -1,6 +1,6 @@
 # Учебные проекты
 
-Командные файлы Windows, проекты xStarter и программы на Pascal и Delphi.
+Командные файлы Windows, проекты xStarter, программы на Pascal и Delphi и учебный веб-справочник.
 
 ## Бакалавриат
 
@@ -66,3 +66,9 @@
 | [Shape Drawing](delphi/object-oriented-programming/shape-drawing/ShapeDrawing.dpr) | Рисует квадрат, круг или эллипс. Позволяет менять размер фигуры и тип контура. |
 | [WinAPI Circle Demo](delphi/object-oriented-programming/winapi-circle-demo/WinApiCircleDemo.dpr) | Рисует круг средствами Win32 и увеличивает его при нажатии кнопки `+`. |
 | [Question Answer](delphi/question-answer/QuestionAnswer.dpr) | Отвечает «Да» или «Нет», а на вопросы, начинающиеся со слова «сколько», выдаёт случайное число от 0 до 99. |
+
+## Системы робототехнических устройств
+
+Учебный веб-справочник, созданный как курсовой проект по дисциплине «Разработка информационных ресурсов». В нём собраны материалы по истории робототехники, биографии учёных и изобретателей и обзоры платформ LEGO Mindstorms, Arduino, Fischertechnik, Xiaomi MiTu, ROBOTIS BIOLOID и VEX.
+
+Справочник написан на HTML и CSS. Для локального просмотра откройте [index.html](digital-guide/robotic-systems/index.html) в браузере из скачанного репозитория.

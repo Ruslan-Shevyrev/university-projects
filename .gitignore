@@ -1,6 +1,9 @@
 # Windows executables
 *.[eE][xX][eE]
 
+# ZIP archives
+*.[zZ][iI][pP]
+
 # Delphi and Pascal build output
 *.dcu
 *.dcp
