@@ -1,6 +1,6 @@
 # Учебные проекты
 
-Командные файлы Windows, проекты xStarter и программы на Pascal.
+Командные файлы Windows, проекты xStarter и программы на Pascal и Delphi.
 
 ## Бакалавриат
 
@@ -44,3 +44,25 @@
 | [`task-06-select-neuron-functions.pas`](pascal/task-06-select-neuron-functions.pas) | Подбирает функции для трёх входных значений, чтобы приблизить сумму к заданному числу. |
 | [`task-07-trapezoid-integration.pas`](pascal/task-07-trapezoid-integration.pas) | Приближённо интегрирует `sin(x)` на отрезке от −2 до 2 методом трапеций. |
 | [`task-08-tv-static-animation.pas`](pascal/task-08-tv-static-animation.pas) | Рисует телевизор и анимирует помехи на экране. |
+
+### Методы оптимизации
+
+Лабораторные в `pascal/optimisation-methods` запускаются как отдельные консольные программы. Функции и границы заданы в коде.
+
+| Файл | Назначение |
+| --- | --- |
+| [`lab-01-find-minimizers.pas`](pascal/optimisation-methods/lab-01-find-minimizers.pas) | Находит все точки глобального минимума кубической функции на `[-2, 2]`, сравнивая границы и стационарные точки. |
+| [`lab-02-find-minimum-value.pas`](pascal/optimisation-methods/lab-02-find-minimum-value.pas) | Вычисляет минимальное значение той же функции на `[-2, 2]`. |
+| [`lab-03-grid-search-minimum.pas`](pascal/optimisation-methods/lab-03-grid-search-minimum.pas) | Приближённо находит минимум `x⁴ + exp(−x)` на `[0, 1]` перебором с шагом `0.00001`. |
+
+## Delphi
+
+Открывайте файлы `.dpr` как отдельные проекты в Delphi.
+
+| Проект | Назначение |
+| --- | --- |
+| [Access Table Viewer](delphi/access-table-viewer/AccessTableViewer.dpr) | Показывает данные из файла Microsoft Access в таблице. Собирайте под Win32 для Jet 4.0 и положите `SampleDatabase.mdb` рядом с `.exe`. |
+| [Expression Tokenizer](delphi/expression-tokenizer/ExpressionTokenizer.dpr) | Проверяет синтаксис арифметического выражения и выводит числа, операции и скобки по отдельности. |
+| [Shape Drawing](delphi/object-oriented-programming/shape-drawing/ShapeDrawing.dpr) | Рисует квадрат, круг или эллипс. Позволяет менять размер фигуры и тип контура. |
+| [WinAPI Circle Demo](delphi/object-oriented-programming/winapi-circle-demo/WinApiCircleDemo.dpr) | Рисует круг средствами Win32 и увеличивает его при нажатии кнопки `+`. |
+| [Question Answer](delphi/question-answer/QuestionAnswer.dpr) | Отвечает «Да» или «Нет», а на вопросы, начинающиеся со слова «сколько», выдаёт случайное число от 0 до 99. |

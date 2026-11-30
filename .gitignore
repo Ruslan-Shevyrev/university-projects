@@ -1,0 +1,33 @@
+# Windows executables
+*.[eE][xX][eE]
+
+# Delphi and Pascal build output
+*.dcu
+*.dcp
+*.bpl
+*.drc
+*.map
+*.tds
+*.ppu
+*.o
+*.obj
+/delphi/**/Win32/
+/delphi/**/Win64/
+
+# Delphi IDE caches and backups
+*.bdsproj.local
+*.dproj.local
+*.identcache
+*.dsk
+*.stat
+*.~*
+__history/
+__recovery/
+
+# Microsoft Access lock files
+*.ldb
+*.laccdb
+
+# Windows Explorer metadata
+Thumbs.db
+Desktop.ini
