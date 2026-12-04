@@ -83,4 +83,6 @@
 
 ## Author
 
-<a href="https://github.com/Ruslan-Shevyrev"><img src="https://github.com/Ruslan-Shevyrev/ruslan-shevyrev/blob/main/logo/ruslan-shevyrev-logo-signature-transparent.svg" width="260" alt="Ruslan Shevyrev on GitHub"></a>
+<a href="https://github.com/Ruslan-Shevyrev">
+	<img src="https://github.com/Ruslan-Shevyrev/ruslan-shevyrev/logo/ruslan-shevyrev-logo-signature-transparent.svg" width="260" alt="Ruslan Shevyrev on GitHub">
+</a>
