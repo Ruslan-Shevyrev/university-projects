@@ -80,3 +80,7 @@
 В папке [nxt-ev3-robots](nxt-ev3-robots) восемь программ NXT (`.rbt`) и один проект EV3 (`.ev3`). Среди проектов NXT есть робот для сумо, лабиринт, роботизированная рука с вариантом для Bluetooth и управление освещением. Проект [Santa Rudolph](nxt-ev3-robots/santa-rudolph.ev3) управляет моторами и воспроизводит звук.
 
 Открывайте `.rbt` в LEGO Mindstorms NXT Software, а `.ev3` — в EV3 Lab.
+
+## Author
+
+<a href="https://github.com/Ruslan-Shevyrev"><img src="./logo/ruslan-shevyrev-logo-signature.svg" width="260" alt="Ruslan Shevyrev on GitHub"></a>
